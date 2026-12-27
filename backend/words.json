@@ -1,0 +1,1109 @@
+[
+  {
+    "id": "yellow",
+    "word": "yellow",
+    "difficulty": "beginner",
+    "meaning": "The color of lemons and ripe bananas.",
+    "exampleSentence": "She painted the door yellow.",
+    "ipa": "ˈjɛloʊ",
+    "pronunciationHint": "YEL-oh"
+  },
+  {
+    "id": "think",
+    "word": "think",
+    "difficulty": "beginner",
+    "meaning": "To use your mind.",
+    "exampleSentence": "I think we should leave early.",
+    "ipa": "θɪŋk",
+    "pronunciationHint": "thingk (tongue between your teeth for “th”)"
+  },
+  {
+    "id": "world",
+    "word": "world",
+    "difficulty": "beginner",
+    "meaning": "The earth and everyone on it.",
+    "exampleSentence": "They sailed around the world.",
+    "ipa": "wɝld",
+    "pronunciationHint": "WURLD (curl your tongue for “r”, then touch for “l”)"
+  },
+  {
+    "id": "happy",
+    "word": "happy",
+    "difficulty": "beginner",
+    "meaning": "Feeling glad or pleased.",
+    "exampleSentence": "The news made everyone happy.",
+    "ipa": "ˈhæpi",
+    "pronunciationHint": "HAP-ee"
+  },
+  {
+    "id": "music",
+    "word": "music",
+    "difficulty": "beginner",
+    "meaning": "Sounds arranged to be enjoyed.",
+    "exampleSentence": "We cooked with music playing.",
+    "ipa": "ˈmjuzɪk",
+    "pronunciationHint": "MYOO-zik"
+  },
+  {
+    "id": "bird",
+    "word": "bird",
+    "difficulty": "beginner",
+    "meaning": "An animal with feathers and wings.",
+    "exampleSentence": "A small bird landed on the fence.",
+    "ipa": "bɝd",
+    "pronunciationHint": "BURD (one long “r” sound in the middle)"
+  },
+  {
+    "id": "brother",
+    "word": "brother",
+    "difficulty": "beginner",
+    "meaning": "A boy or man who shares your parents.",
+    "exampleSentence": "My brother lives in Chicago.",
+    "ipa": "ˈbrʌðɚ",
+    "pronunciationHint": "BRUH-ther (soft “th”, with your voice on)"
+  },
+  {
+    "id": "apple",
+    "word": "apple",
+    "difficulty": "beginner",
+    "meaning": "A round fruit with red or green skin.",
+    "exampleSentence": "She eats an apple every day.",
+    "ipa": "ˈæpəl",
+    "pronunciationHint": "AP-uhl"
+  },
+  {
+    "id": "house",
+    "word": "house",
+    "difficulty": "beginner",
+    "meaning": "A building where people live.",
+    "exampleSentence": "Their house has a blue roof.",
+    "ipa": "haʊs",
+    "pronunciationHint": "HOUSS (ends in “ss”, not “z”)"
+  },
+  {
+    "id": "school",
+    "word": "school",
+    "difficulty": "beginner",
+    "meaning": "A place where children learn.",
+    "exampleSentence": "The school opens at eight.",
+    "ipa": "skul",
+    "pronunciationHint": "SKOOL"
+  },
+  {
+    "id": "table",
+    "word": "table",
+    "difficulty": "beginner",
+    "meaning": "Furniture with a flat top and legs.",
+    "exampleSentence": "Put the plates on the table.",
+    "ipa": "ˈteɪbəl",
+    "pronunciationHint": "TAY-buhl"
+  },
+  {
+    "id": "river",
+    "word": "river",
+    "difficulty": "beginner",
+    "meaning": "A long, wide stream of water.",
+    "exampleSentence": "We walked along the river.",
+    "ipa": "ˈrɪvɚ",
+    "pronunciationHint": "RIV-ur"
+  },
+  {
+    "id": "money",
+    "word": "money",
+    "difficulty": "beginner",
+    "meaning": "What you use to pay for things.",
+    "exampleSentence": "He saved money for a bike.",
+    "ipa": "ˈmʌni",
+    "pronunciationHint": "MUHN-ee"
+  },
+  {
+    "id": "mother",
+    "word": "mother",
+    "difficulty": "beginner",
+    "meaning": "A woman who has a child.",
+    "exampleSentence": "My mother loves old movies.",
+    "ipa": "ˈmʌðɚ",
+    "pronunciationHint": "MUHTH-ur"
+  },
+  {
+    "id": "father",
+    "word": "father",
+    "difficulty": "beginner",
+    "meaning": "A man who has a child.",
+    "exampleSentence": "Her father drives a truck.",
+    "ipa": "ˈfɑðɚ",
+    "pronunciationHint": "FAH-thur"
+  },
+  {
+    "id": "sister",
+    "word": "sister",
+    "difficulty": "beginner",
+    "meaning": "A girl or woman who shares your parents.",
+    "exampleSentence": "His sister plays the drums.",
+    "ipa": "ˈsɪstɚ",
+    "pronunciationHint": "SISS-tur"
+  },
+  {
+    "id": "kitchen",
+    "word": "kitchen",
+    "difficulty": "beginner",
+    "meaning": "The room where you cook.",
+    "exampleSentence": "The kitchen smells like coffee.",
+    "ipa": "ˈkɪtʃən",
+    "pronunciationHint": "KICH-uhn"
+  },
+  {
+    "id": "garden",
+    "word": "garden",
+    "difficulty": "beginner",
+    "meaning": "Ground where plants are grown.",
+    "exampleSentence": "Tomatoes grow in our garden.",
+    "ipa": "ˈɡɑrdən",
+    "pronunciationHint": "GAR-duhn"
+  },
+  {
+    "id": "window",
+    "word": "window",
+    "difficulty": "beginner",
+    "meaning": "An opening in a wall, covered with glass.",
+    "exampleSentence": "Please open the window.",
+    "ipa": "ˈwɪndoʊ",
+    "pronunciationHint": "WIN-doh"
+  },
+  {
+    "id": "summer",
+    "word": "summer",
+    "difficulty": "beginner",
+    "meaning": "The warmest season.",
+    "exampleSentence": "We swim a lot in summer.",
+    "ipa": "ˈsʌmɚ",
+    "pronunciationHint": "SUHM-ur"
+  },
+  {
+    "id": "winter",
+    "word": "winter",
+    "difficulty": "beginner",
+    "meaning": "The coldest season.",
+    "exampleSentence": "It snows here every winter.",
+    "ipa": "ˈwɪntɚ",
+    "pronunciationHint": "WIN-tur"
+  },
+  {
+    "id": "flower",
+    "word": "flower",
+    "difficulty": "beginner",
+    "meaning": "The colorful part of a plant.",
+    "exampleSentence": "He picked a yellow flower.",
+    "ipa": "ˈflaʊɚ",
+    "pronunciationHint": "FLOU-ur (rhymes with “power”)"
+  },
+  {
+    "id": "bread",
+    "word": "bread",
+    "difficulty": "beginner",
+    "meaning": "Food made from baked flour and water.",
+    "exampleSentence": "I bought fresh bread.",
+    "ipa": "brɛd",
+    "pronunciationHint": "BRED"
+  },
+  {
+    "id": "cheese",
+    "word": "cheese",
+    "difficulty": "beginner",
+    "meaning": "Solid food made from milk.",
+    "exampleSentence": "Add some cheese to the pasta.",
+    "ipa": "tʃiz",
+    "pronunciationHint": "CHEEZ"
+  },
+  {
+    "id": "chicken",
+    "word": "chicken",
+    "difficulty": "beginner",
+    "meaning": "A bird kept for eggs and meat.",
+    "exampleSentence": "We had chicken for dinner.",
+    "ipa": "ˈtʃɪkən",
+    "pronunciationHint": "CHIK-uhn"
+  },
+  {
+    "id": "breakfast",
+    "word": "breakfast",
+    "difficulty": "beginner",
+    "meaning": "The first meal of the day.",
+    "exampleSentence": "He skipped breakfast today.",
+    "ipa": "ˈbrɛkfəst",
+    "pronunciationHint": "BREK-fuhst"
+  },
+  {
+    "id": "teacher",
+    "word": "teacher",
+    "difficulty": "beginner",
+    "meaning": "Someone who helps others learn.",
+    "exampleSentence": "The teacher smiled at us.",
+    "ipa": "ˈtitʃɚ",
+    "pronunciationHint": "TEE-chur"
+  },
+  {
+    "id": "doctor",
+    "word": "doctor",
+    "difficulty": "beginner",
+    "meaning": "Someone who treats sick people.",
+    "exampleSentence": "The doctor checked my knee.",
+    "ipa": "ˈdɑktɚ",
+    "pronunciationHint": "DAHK-tur"
+  },
+  {
+    "id": "seven",
+    "word": "seven",
+    "difficulty": "beginner",
+    "meaning": "The number after six.",
+    "exampleSentence": "The shop closes at seven.",
+    "ipa": "ˈsɛvən",
+    "pronunciationHint": "SEV-uhn"
+  },
+  {
+    "id": "three",
+    "word": "three",
+    "difficulty": "beginner",
+    "meaning": "The number after two.",
+    "exampleSentence": "They have three cats.",
+    "ipa": "θri",
+    "pronunciationHint": "THREE (tongue between your teeth for “th”)"
+  },
+  {
+    "id": "birthday",
+    "word": "birthday",
+    "difficulty": "beginner",
+    "meaning": "The day you were born, each year.",
+    "exampleSentence": "Her birthday is in June.",
+    "ipa": "ˈbɝθˌdeɪ",
+    "pronunciationHint": "BURTH-day"
+  },
+  {
+    "id": "heart",
+    "word": "heart",
+    "difficulty": "beginner",
+    "meaning": "The organ that pumps your blood.",
+    "exampleSentence": "My heart was beating fast.",
+    "ipa": "hɑrt",
+    "pronunciationHint": "HART"
+  },
+  {
+    "id": "friend",
+    "word": "friend",
+    "difficulty": "beginner",
+    "meaning": "A person you know and like.",
+    "exampleSentence": "A friend helped me move.",
+    "ipa": "frɛnd",
+    "pronunciationHint": "FREND"
+  },
+  {
+    "id": "morning",
+    "word": "morning",
+    "difficulty": "beginner",
+    "meaning": "The early part of the day.",
+    "exampleSentence": "I run in the morning.",
+    "ipa": "ˈmɔrnɪŋ",
+    "pronunciationHint": "MOR-ning"
+  },
+  {
+    "id": "monkey",
+    "word": "monkey",
+    "difficulty": "beginner",
+    "meaning": "An animal with a long tail that climbs trees.",
+    "exampleSentence": "The monkey stole a banana.",
+    "ipa": "ˈmʌŋki",
+    "pronunciationHint": "MUHNG-kee"
+  },
+  {
+    "id": "mountain",
+    "word": "mountain",
+    "difficulty": "beginner",
+    "meaning": "A very high hill.",
+    "exampleSentence": "Snow covered the mountain.",
+    "ipa": "ˈmaʊntən",
+    "pronunciationHint": "MOUN-tuhn"
+  },
+  {
+    "id": "paper",
+    "word": "paper",
+    "difficulty": "beginner",
+    "meaning": "Thin sheets for writing on.",
+    "exampleSentence": "Write it on this paper.",
+    "ipa": "ˈpeɪpɚ",
+    "pronunciationHint": "PAY-pur"
+  },
+  {
+    "id": "sugar",
+    "word": "sugar",
+    "difficulty": "beginner",
+    "meaning": "Sweet grains used in food.",
+    "exampleSentence": "No sugar in my tea, please.",
+    "ipa": "ˈʃʊɡɚ",
+    "pronunciationHint": "SHUUG-ur"
+  },
+  {
+    "id": "ticket",
+    "word": "ticket",
+    "difficulty": "beginner",
+    "meaning": "A pass that lets you travel or enter.",
+    "exampleSentence": "I lost my train ticket.",
+    "ipa": "ˈtɪkət",
+    "pronunciationHint": "TIK-uht"
+  },
+  {
+    "id": "smile",
+    "word": "smile",
+    "difficulty": "beginner",
+    "meaning": "To turn up your mouth when happy.",
+    "exampleSentence": "The photo made him smile.",
+    "ipa": "smaɪl",
+    "pronunciationHint": "SMYL (rhymes with “while”)"
+  },
+  {
+    "id": "vegetable",
+    "word": "vegetable",
+    "difficulty": "intermediate",
+    "meaning": "A plant, or part of one, eaten as food.",
+    "exampleSentence": "Pick one vegetable for the soup.",
+    "ipa": "ˈvɛdʒtəbəl",
+    "pronunciationHint": "VEJ-tuh-bul (three beats, not four)"
+  },
+  {
+    "id": "island",
+    "word": "island",
+    "difficulty": "intermediate",
+    "meaning": "Land with water all around it.",
+    "exampleSentence": "The ferry reaches the island at noon.",
+    "ipa": "ˈaɪlənd",
+    "pronunciationHint": "EYE-lund (the “s” is silent)"
+  },
+  {
+    "id": "muscle",
+    "word": "muscle",
+    "difficulty": "intermediate",
+    "meaning": "Body tissue that makes you move.",
+    "exampleSentence": "He pulled a muscle in his leg.",
+    "ipa": "ˈmʌsəl",
+    "pronunciationHint": "MUH-sul (the “c” is silent)"
+  },
+  {
+    "id": "recipe",
+    "word": "recipe",
+    "difficulty": "intermediate",
+    "meaning": "Instructions for cooking something.",
+    "exampleSentence": "This recipe takes twenty minutes.",
+    "ipa": "ˈrɛsəpi",
+    "pronunciationHint": "RESS-uh-pee (three beats)"
+  },
+  {
+    "id": "stomach",
+    "word": "stomach",
+    "difficulty": "intermediate",
+    "meaning": "The organ where food goes first.",
+    "exampleSentence": "My stomach is growling.",
+    "ipa": "ˈstʌmək",
+    "pronunciationHint": "STUM-uk (ends in a “k” sound)"
+  },
+  {
+    "id": "knowledge",
+    "word": "knowledge",
+    "difficulty": "intermediate",
+    "meaning": "What you know and understand.",
+    "exampleSentence": "Her knowledge of trees is amazing.",
+    "ipa": "ˈnɑlɪdʒ",
+    "pronunciationHint": "NAH-lij (the “k” is silent)"
+  },
+  {
+    "id": "weather",
+    "word": "weather",
+    "difficulty": "intermediate",
+    "meaning": "Conditions outside, such as rain or sun.",
+    "exampleSentence": "The weather changed by lunchtime.",
+    "ipa": "ˈwɛðɚ",
+    "pronunciationHint": "WEH-ther (soft “th”, with your voice on)"
+  },
+  {
+    "id": "science",
+    "word": "science",
+    "difficulty": "intermediate",
+    "meaning": "The study of how the world works.",
+    "exampleSentence": "Science was her best subject.",
+    "ipa": "ˈsaɪəns",
+    "pronunciationHint": "SY-uhns"
+  },
+  {
+    "id": "language",
+    "word": "language",
+    "difficulty": "intermediate",
+    "meaning": "Words people use to communicate.",
+    "exampleSentence": "Which language do you speak?",
+    "ipa": "ˈlæŋɡwədʒ",
+    "pronunciationHint": "LANG-gwuhj"
+  },
+  {
+    "id": "museum",
+    "word": "museum",
+    "difficulty": "intermediate",
+    "meaning": "A place that displays art or old things.",
+    "exampleSentence": "The museum is free on Sundays.",
+    "ipa": "mjuˈziəm",
+    "pronunciationHint": "myoo-ZEE-uhm"
+  },
+  {
+    "id": "business",
+    "word": "business",
+    "difficulty": "intermediate",
+    "meaning": "Buying and selling, or a company.",
+    "exampleSentence": "They run a small business.",
+    "ipa": "ˈbɪznəs",
+    "pronunciationHint": "BIZ-nuhss"
+  },
+  {
+    "id": "daughter",
+    "word": "daughter",
+    "difficulty": "intermediate",
+    "meaning": "Someone's female child.",
+    "exampleSentence": "Their daughter studies law.",
+    "ipa": "ˈdɔtɚ",
+    "pronunciationHint": "DAW-tur"
+  },
+  {
+    "id": "neighbor",
+    "word": "neighbor",
+    "difficulty": "intermediate",
+    "meaning": "A person who lives near you.",
+    "exampleSentence": "Our neighbor feeds the cat.",
+    "ipa": "ˈneɪbɚ",
+    "pronunciationHint": "NAY-bur"
+  },
+  {
+    "id": "enough",
+    "word": "enough",
+    "difficulty": "intermediate",
+    "meaning": "As much as you need.",
+    "exampleSentence": "Do we have enough chairs?",
+    "ipa": "ɪˈnʌf",
+    "pronunciationHint": "ih-NUHF"
+  },
+  {
+    "id": "believe",
+    "word": "believe",
+    "difficulty": "intermediate",
+    "meaning": "To think something is true.",
+    "exampleSentence": "I believe every word.",
+    "ipa": "bɪˈliv",
+    "pronunciationHint": "bih-LEEV"
+  },
+  {
+    "id": "courage",
+    "word": "courage",
+    "difficulty": "intermediate",
+    "meaning": "The strength to face fear.",
+    "exampleSentence": "It took courage to speak up.",
+    "ipa": "ˈkɝədʒ",
+    "pronunciationHint": "KUR-uhj"
+  },
+  {
+    "id": "delicious",
+    "word": "delicious",
+    "difficulty": "intermediate",
+    "meaning": "Tasting very good.",
+    "exampleSentence": "This soup is delicious.",
+    "ipa": "dɪˈlɪʃəs",
+    "pronunciationHint": "dih-LISH-uhss"
+  },
+  {
+    "id": "engine",
+    "word": "engine",
+    "difficulty": "intermediate",
+    "meaning": "The machine that powers a vehicle.",
+    "exampleSentence": "The engine made a strange noise.",
+    "ipa": "ˈɛndʒən",
+    "pronunciationHint": "EN-juhn"
+  },
+  {
+    "id": "foreign",
+    "word": "foreign",
+    "difficulty": "intermediate",
+    "meaning": "From another country.",
+    "exampleSentence": "He collects foreign coins.",
+    "ipa": "ˈfɔrən",
+    "pronunciationHint": "FAW-ruhn"
+  },
+  {
+    "id": "guitar",
+    "word": "guitar",
+    "difficulty": "intermediate",
+    "meaning": "A musical instrument with strings.",
+    "exampleSentence": "She plays guitar in a band.",
+    "ipa": "ɡɪˈtɑr",
+    "pronunciationHint": "gih-TAR"
+  },
+  {
+    "id": "honest",
+    "word": "honest",
+    "difficulty": "intermediate",
+    "meaning": "Truthful and fair.",
+    "exampleSentence": "Give me an honest answer.",
+    "ipa": "ˈɑnəst",
+    "pronunciationHint": "AH-nuhst"
+  },
+  {
+    "id": "hospital",
+    "word": "hospital",
+    "difficulty": "intermediate",
+    "meaning": "A place where sick people are treated.",
+    "exampleSentence": "The hospital is two blocks away.",
+    "ipa": "ˈhɑˌspɪtəl",
+    "pronunciationHint": "HAH-spit-uhl"
+  },
+  {
+    "id": "journey",
+    "word": "journey",
+    "difficulty": "intermediate",
+    "meaning": "A trip from one place to another.",
+    "exampleSentence": "The journey took nine hours.",
+    "ipa": "ˈdʒɝni",
+    "pronunciationHint": "JUR-nee"
+  },
+  {
+    "id": "machine",
+    "word": "machine",
+    "difficulty": "intermediate",
+    "meaning": "A device that does work.",
+    "exampleSentence": "The machine sorts letters.",
+    "ipa": "məˈʃin",
+    "pronunciationHint": "muh-SHEEN"
+  },
+  {
+    "id": "measure",
+    "word": "measure",
+    "difficulty": "intermediate",
+    "meaning": "To find the size of something.",
+    "exampleSentence": "Measure the wall first.",
+    "ipa": "ˈmɛʒɚ",
+    "pronunciationHint": "MEZH-ur"
+  },
+  {
+    "id": "medicine",
+    "word": "medicine",
+    "difficulty": "intermediate",
+    "meaning": "Something you take to get well.",
+    "exampleSentence": "Take the medicine with food.",
+    "ipa": "ˈmɛdəsən",
+    "pronunciationHint": "MED-uh-suhn"
+  },
+  {
+    "id": "ocean",
+    "word": "ocean",
+    "difficulty": "intermediate",
+    "meaning": "A very large area of salt water.",
+    "exampleSentence": "The ocean was calm today.",
+    "ipa": "ˈoʊʃən",
+    "pronunciationHint": "OH-shuhn"
+  },
+  {
+    "id": "opinion",
+    "word": "opinion",
+    "difficulty": "intermediate",
+    "meaning": "What you think about something.",
+    "exampleSentence": "Everyone had an opinion.",
+    "ipa": "əˈpɪnjən",
+    "pronunciationHint": "uh-PIN-yuhn"
+  },
+  {
+    "id": "pleasure",
+    "word": "pleasure",
+    "difficulty": "intermediate",
+    "meaning": "A feeling of enjoyment.",
+    "exampleSentence": "Reading is a great pleasure.",
+    "ipa": "ˈplɛʒɚ",
+    "pronunciationHint": "PLEZH-ur"
+  },
+  {
+    "id": "shoulder",
+    "word": "shoulder",
+    "difficulty": "intermediate",
+    "meaning": "The place where your arm joins your body.",
+    "exampleSentence": "He tapped my shoulder.",
+    "ipa": "ˈʃoʊldɚ",
+    "pronunciationHint": "SHOHL-dur"
+  },
+  {
+    "id": "surface",
+    "word": "surface",
+    "difficulty": "intermediate",
+    "meaning": "The outside or top layer.",
+    "exampleSentence": "The table has a smooth surface.",
+    "ipa": "ˈsɝfəs",
+    "pronunciationHint": "SUR-fuhss"
+  },
+  {
+    "id": "treasure",
+    "word": "treasure",
+    "difficulty": "intermediate",
+    "meaning": "Gold, jewels or other valuable things.",
+    "exampleSentence": "They searched for treasure.",
+    "ipa": "ˈtrɛʒɚ",
+    "pronunciationHint": "TREZH-ur"
+  },
+  {
+    "id": "umbrella",
+    "word": "umbrella",
+    "difficulty": "intermediate",
+    "meaning": "Something you hold to keep off rain.",
+    "exampleSentence": "Take an umbrella with you.",
+    "ipa": "əmˈbrɛlə",
+    "pronunciationHint": "uhm-BREL-uh"
+  },
+  {
+    "id": "vacation",
+    "word": "vacation",
+    "difficulty": "intermediate",
+    "meaning": "Time away from work or school.",
+    "exampleSentence": "We need a long vacation.",
+    "ipa": "veɪˈkeɪʃən",
+    "pronunciationHint": "vay-KAY-shuhn"
+  },
+  {
+    "id": "village",
+    "word": "village",
+    "difficulty": "intermediate",
+    "meaning": "A small town in the country.",
+    "exampleSentence": "The village has one shop.",
+    "ipa": "ˈvɪlədʒ",
+    "pronunciationHint": "VIL-uhj"
+  },
+  {
+    "id": "yesterday",
+    "word": "yesterday",
+    "difficulty": "intermediate",
+    "meaning": "The day before today.",
+    "exampleSentence": "I called you yesterday.",
+    "ipa": "ˈjɛstɚˌdeɪ",
+    "pronunciationHint": "YESS-tur-day"
+  },
+  {
+    "id": "calendar",
+    "word": "calendar",
+    "difficulty": "intermediate",
+    "meaning": "A chart of days and months.",
+    "exampleSentence": "Mark it on the calendar.",
+    "ipa": "ˈkæləndɚ",
+    "pronunciationHint": "KAL-uhn-dur"
+  },
+  {
+    "id": "balance",
+    "word": "balance",
+    "difficulty": "intermediate",
+    "meaning": "The ability to stay steady.",
+    "exampleSentence": "He lost his balance and fell.",
+    "ipa": "ˈbæləns",
+    "pronunciationHint": "BAL-uhns"
+  },
+  {
+    "id": "castle",
+    "word": "castle",
+    "difficulty": "intermediate",
+    "meaning": "A large old building with thick walls.",
+    "exampleSentence": "The castle sits on a hill.",
+    "ipa": "ˈkæsəl",
+    "pronunciationHint": "KASS-uhl"
+  },
+  {
+    "id": "climate",
+    "word": "climate",
+    "difficulty": "intermediate",
+    "meaning": "The usual weather of a place.",
+    "exampleSentence": "This climate suits oranges.",
+    "ipa": "ˈklaɪmət",
+    "pronunciationHint": "KLY-muht"
+  },
+  {
+    "id": "curious",
+    "word": "curious",
+    "difficulty": "intermediate",
+    "meaning": "Wanting to know more.",
+    "exampleSentence": "The puppy is curious about everything.",
+    "ipa": "ˈkjʊriəs",
+    "pronunciationHint": "KYUUR-ee-uhss"
+  },
+  {
+    "id": "elephant",
+    "word": "elephant",
+    "difficulty": "intermediate",
+    "meaning": "A huge gray animal with a trunk.",
+    "exampleSentence": "The elephant sprayed water.",
+    "ipa": "ˈɛləfənt",
+    "pronunciationHint": "EL-uh-fuhnt"
+  },
+  {
+    "id": "thoroughly",
+    "word": "thoroughly",
+    "difficulty": "advanced",
+    "meaning": "Completely and with care.",
+    "exampleSentence": "Wash the rice thoroughly.",
+    "ipa": "ˈθɝoʊli",
+    "pronunciationHint": "THUR-oh-lee"
+  },
+  {
+    "id": "anonymous",
+    "word": "anonymous",
+    "difficulty": "advanced",
+    "meaning": "With the name not known or not given.",
+    "exampleSentence": "The gift came from an anonymous donor.",
+    "ipa": "əˈnɑnəməs",
+    "pronunciationHint": "uh-NAH-nuh-mus"
+  },
+  {
+    "id": "hierarchy",
+    "word": "hierarchy",
+    "difficulty": "advanced",
+    "meaning": "A system that ranks people or things.",
+    "exampleSentence": "The company has a simple hierarchy.",
+    "ipa": "ˈhaɪˌrɑrki",
+    "pronunciationHint": "HY-rar-kee"
+  },
+  {
+    "id": "choreography",
+    "word": "choreography",
+    "difficulty": "advanced",
+    "meaning": "The planned steps of a dance.",
+    "exampleSentence": "The choreography took weeks to learn.",
+    "ipa": "ˌkɔriˈɑɡrəfi",
+    "pronunciationHint": "kor-ee-AH-gruh-fee"
+  },
+  {
+    "id": "architecture",
+    "word": "architecture",
+    "difficulty": "advanced",
+    "meaning": "The design of buildings.",
+    "exampleSentence": "Chicago is famous for its architecture.",
+    "ipa": "ˈɑrkəˌtɛktʃɚ",
+    "pronunciationHint": "AR-kuh-tek-cher (“ch” sounds like “k” at first)"
+  },
+  {
+    "id": "phenomenon",
+    "word": "phenomenon",
+    "difficulty": "advanced",
+    "meaning": "Something that happens and can be observed.",
+    "exampleSentence": "Lightning is a natural phenomenon.",
+    "ipa": "fəˈnɑməˌnɑn",
+    "pronunciationHint": "fuh-NAH-muh-nahn"
+  },
+  {
+    "id": "psychology",
+    "word": "psychology",
+    "difficulty": "advanced",
+    "meaning": "The study of the mind.",
+    "exampleSentence": "He is studying psychology.",
+    "ipa": "saɪˈkɑlədʒi",
+    "pronunciationHint": "sy-KAH-luh-jee"
+  },
+  {
+    "id": "philosophy",
+    "word": "philosophy",
+    "difficulty": "advanced",
+    "meaning": "The study of ideas about life and truth.",
+    "exampleSentence": "Her philosophy is simple: be kind.",
+    "ipa": "fəˈlɑsəfi",
+    "pronunciationHint": "fuh-LAH-suh-fee"
+  },
+  {
+    "id": "pronunciation",
+    "word": "pronunciation",
+    "difficulty": "advanced",
+    "meaning": "The way a word is said.",
+    "exampleSentence": "Your pronunciation is improving.",
+    "ipa": "proʊˌnʌnsiˈeɪʃən",
+    "pronunciationHint": "proh-nuhn-see-AY-shuhn"
+  },
+  {
+    "id": "responsibility",
+    "word": "responsibility",
+    "difficulty": "advanced",
+    "meaning": "A duty to take care of something.",
+    "exampleSentence": "The dog is your responsibility.",
+    "ipa": "riˌspɑnsəˈbɪləti",
+    "pronunciationHint": "ree-spahn-suh-BIL-uh-tee"
+  },
+  {
+    "id": "vocabulary",
+    "word": "vocabulary",
+    "difficulty": "advanced",
+    "meaning": "All the words a person knows.",
+    "exampleSentence": "Reading builds your vocabulary.",
+    "ipa": "voʊˈkæbjəˌlɛri",
+    "pronunciationHint": "voh-KAB-yuh-ler-ee"
+  },
+  {
+    "id": "catastrophe",
+    "word": "catastrophe",
+    "difficulty": "advanced",
+    "meaning": "A sudden, terrible event.",
+    "exampleSentence": "The flood was a catastrophe.",
+    "ipa": "kəˈtæstrəfi",
+    "pronunciationHint": "kuh-TASS-truh-fee"
+  },
+  {
+    "id": "miscellaneous",
+    "word": "miscellaneous",
+    "difficulty": "advanced",
+    "meaning": "Made up of many different things.",
+    "exampleSentence": "Put it in the miscellaneous drawer.",
+    "ipa": "ˌmɪsəˈleɪniəs",
+    "pronunciationHint": "miss-uh-LAY-nee-uhss"
+  },
+  {
+    "id": "hypothesis",
+    "word": "hypothesis",
+    "difficulty": "advanced",
+    "meaning": "An idea that can be tested.",
+    "exampleSentence": "The results support her hypothesis.",
+    "ipa": "haɪˈpɑθəsəs",
+    "pronunciationHint": "hy-PAH-thuh-suhss"
+  },
+  {
+    "id": "photographer",
+    "word": "photographer",
+    "difficulty": "advanced",
+    "meaning": "A person who takes pictures.",
+    "exampleSentence": "The photographer asked us to smile.",
+    "ipa": "fəˈtɑɡrəfɚ",
+    "pronunciationHint": "fuh-TAH-gruh-fur"
+  },
+  {
+    "id": "ambiguous",
+    "word": "ambiguous",
+    "difficulty": "advanced",
+    "meaning": "Having more than one possible meaning.",
+    "exampleSentence": "His answer was ambiguous.",
+    "ipa": "æmˈbɪɡjuəs",
+    "pronunciationHint": "am-BIG-yoo-uhss"
+  },
+  {
+    "id": "camouflage",
+    "word": "camouflage",
+    "difficulty": "advanced",
+    "meaning": "Colors or patterns that hide something.",
+    "exampleSentence": "The moth's wings are perfect camouflage.",
+    "ipa": "ˈkæməˌflɑʒ",
+    "pronunciationHint": "KAM-uh-flahzh"
+  },
+  {
+    "id": "chronological",
+    "word": "chronological",
+    "difficulty": "advanced",
+    "meaning": "In the order that things happened.",
+    "exampleSentence": "List the events in chronological order.",
+    "ipa": "ˌkrɑnəˈlɑdʒɪkəl",
+    "pronunciationHint": "krah-nuh-LAH-jih-kuhl"
+  },
+  {
+    "id": "colleague",
+    "word": "colleague",
+    "difficulty": "advanced",
+    "meaning": "A person you work with.",
+    "exampleSentence": "A colleague covered my shift.",
+    "ipa": "ˈkɑliɡ",
+    "pronunciationHint": "KAH-leeg"
+  },
+  {
+    "id": "conscious",
+    "word": "conscious",
+    "difficulty": "advanced",
+    "meaning": "Awake, or aware of something.",
+    "exampleSentence": "She made a conscious choice.",
+    "ipa": "ˈkɑnʃəs",
+    "pronunciationHint": "KAHN-shuhss"
+  },
+  {
+    "id": "controversial",
+    "word": "controversial",
+    "difficulty": "advanced",
+    "meaning": "Causing a lot of disagreement.",
+    "exampleSentence": "The plan was controversial.",
+    "ipa": "ˌkɑntrəˈvɝʃəl",
+    "pronunciationHint": "kahn-truh-VUR-shuhl"
+  },
+  {
+    "id": "coincidence",
+    "word": "coincidence",
+    "difficulty": "advanced",
+    "meaning": "Two things happening together by chance.",
+    "exampleSentence": "Meeting you here is a coincidence.",
+    "ipa": "koʊˈɪnsɪdəns",
+    "pronunciationHint": "koh-IN-sih-duhns"
+  },
+  {
+    "id": "enthusiasm",
+    "word": "enthusiasm",
+    "difficulty": "advanced",
+    "meaning": "Strong interest and excitement.",
+    "exampleSentence": "His enthusiasm is contagious.",
+    "ipa": "ɪnˈθuziˌæzəm",
+    "pronunciationHint": "in-THOO-zee-az-uhm"
+  },
+  {
+    "id": "exaggerate",
+    "word": "exaggerate",
+    "difficulty": "advanced",
+    "meaning": "To make something sound bigger than it is.",
+    "exampleSentence": "Don't exaggerate the problem.",
+    "ipa": "ɪɡˈzædʒɚˌeɪt",
+    "pronunciationHint": "ig-ZAJ-ur-ayt"
+  },
+  {
+    "id": "electricity",
+    "word": "electricity",
+    "difficulty": "advanced",
+    "meaning": "Power that runs lights and machines.",
+    "exampleSentence": "The storm cut off the electricity.",
+    "ipa": "ɪˌlɛkˈtrɪsəti",
+    "pronunciationHint": "ih-lek-TRISS-uh-tee"
+  },
+  {
+    "id": "sophisticated",
+    "word": "sophisticated",
+    "difficulty": "advanced",
+    "meaning": "Complex, or having refined taste.",
+    "exampleSentence": "It is a sophisticated design.",
+    "ipa": "səˈfɪstəˌkeɪtɪd",
+    "pronunciationHint": "suh-FISS-tuh-kay-tid"
+  },
+  {
+    "id": "spontaneous",
+    "word": "spontaneous",
+    "difficulty": "advanced",
+    "meaning": "Done without planning.",
+    "exampleSentence": "We took a spontaneous trip.",
+    "ipa": "spɑnˈteɪniəs",
+    "pronunciationHint": "spahn-TAY-nee-uhss"
+  },
+  {
+    "id": "synthesis",
+    "word": "synthesis",
+    "difficulty": "advanced",
+    "meaning": "Combining parts into a whole.",
+    "exampleSentence": "The essay is a synthesis of ideas.",
+    "ipa": "ˈsɪnθəsəs",
+    "pronunciationHint": "SIN-thuh-suhss"
+  },
+  {
+    "id": "technique",
+    "word": "technique",
+    "difficulty": "advanced",
+    "meaning": "A particular way of doing something.",
+    "exampleSentence": "She taught me a new technique.",
+    "ipa": "tɛkˈnik",
+    "pronunciationHint": "tek-NEEK"
+  },
+  {
+    "id": "unanimous",
+    "word": "unanimous",
+    "difficulty": "advanced",
+    "meaning": "Agreed on by everyone.",
+    "exampleSentence": "The vote was unanimous.",
+    "ipa": "juˈnænəməs",
+    "pronunciationHint": "yoo-NAN-uh-muhss"
+  },
+  {
+    "id": "infrastructure",
+    "word": "infrastructure",
+    "difficulty": "advanced",
+    "meaning": "Basic systems such as roads and power.",
+    "exampleSentence": "The city improved its infrastructure.",
+    "ipa": "ˌɪnfrəˈstrʌktʃɚ",
+    "pronunciationHint": "in-fruh-STRUHK-chur"
+  },
+  {
+    "id": "meticulous",
+    "word": "meticulous",
+    "difficulty": "advanced",
+    "meaning": "Very careful about details.",
+    "exampleSentence": "He keeps meticulous notes.",
+    "ipa": "məˈtɪkjələs",
+    "pronunciationHint": "muh-TIK-yuh-luhss"
+  },
+  {
+    "id": "rhythm",
+    "word": "rhythm",
+    "difficulty": "advanced",
+    "meaning": "A regular pattern of sound or movement.",
+    "exampleSentence": "The dancers followed the rhythm.",
+    "ipa": "ˈrɪðəm",
+    "pronunciationHint": "RITH-uhm"
+  },
+  {
+    "id": "simultaneous",
+    "word": "simultaneous",
+    "difficulty": "advanced",
+    "meaning": "Happening at the same time.",
+    "exampleSentence": "There were two simultaneous alarms.",
+    "ipa": "ˌsaɪməlˈteɪniəs",
+    "pronunciationHint": "sy-muhl-TAY-nee-uhss"
+  },
+  {
+    "id": "surveillance",
+    "word": "surveillance",
+    "difficulty": "advanced",
+    "meaning": "Careful watching of a person or place.",
+    "exampleSentence": "The bank is under surveillance.",
+    "ipa": "sɚˈveɪləns",
+    "pronunciationHint": "sur-VAY-luhns"
+  },
+  {
+    "id": "refrigerator",
+    "word": "refrigerator",
+    "difficulty": "advanced",
+    "meaning": "A machine that keeps food cold.",
+    "exampleSentence": "The milk is in the refrigerator.",
+    "ipa": "rəˈfrɪdʒɚˌeɪtɚ",
+    "pronunciationHint": "ruh-FRIJ-ur-ay-tur"
+  },
+  {
+    "id": "guarantee",
+    "word": "guarantee",
+    "difficulty": "advanced",
+    "meaning": "A firm promise.",
+    "exampleSentence": "I guarantee you will like it.",
+    "ipa": "ˌɡɛrənˈti",
+    "pronunciationHint": "ger-uhn-TEE"
+  },
+  {
+    "id": "acknowledge",
+    "word": "acknowledge",
+    "difficulty": "advanced",
+    "meaning": "To accept that something is true.",
+    "exampleSentence": "He acknowledged his mistake.",
+    "ipa": "ækˈnɑlɪdʒ",
+    "pronunciationHint": "ak-NAH-lij"
+  },
+  {
+    "id": "persuasive",
+    "word": "persuasive",
+    "difficulty": "advanced",
+    "meaning": "Able to make people agree.",
+    "exampleSentence": "She gave a persuasive speech.",
+    "ipa": "pɚˈsweɪsɪv",
+    "pronunciationHint": "pur-SWAY-siv"
+  },
+  {
+    "id": "conscientious",
+    "word": "conscientious",
+    "difficulty": "advanced",
+    "meaning": "Careful to do what is right.",
+    "exampleSentence": "He is a conscientious student.",
+    "ipa": "ˌkɑnʃiˈɛnʃəs",
+    "pronunciationHint": "kahn-shee-EN-shuhss"
+  },
+  {
+    "id": "bureaucracy",
+    "word": "bureaucracy",
+    "difficulty": "advanced",
+    "meaning": "A system with many rules and officials.",
+    "exampleSentence": "The bureaucracy slowed everything down.",
+    "ipa": "bjʊˈrɑkrəsi",
+    "pronunciationHint": "byuu-RAH-kruh-see"
+  }
+]

@@ -1,0 +1,25 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Local data
+*.db
+*.db-journal
+
+# Next.js
+node_modules/
+.next/
+next-env.d.ts
+
+.vercel
+.DS_Store
+
+# Editor and tool files
+.vscode/
+frontend/AGENTS.md

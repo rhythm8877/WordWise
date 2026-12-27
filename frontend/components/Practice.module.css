@@ -1,0 +1,76 @@
+.screen { position: relative; isolation: isolate; min-height: 100dvh; display: flex; flex-direction: column; overflow: clip; }
+
+/* While the microphone is open, marigold spreads out from the mic button and fills the screen. */
+.flood {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--marigold);
+  clip-path: circle(0 at var(--mic-x, 50%) calc(100% - 5.5rem));
+  transition: clip-path 320ms var(--ease-out);
+}
+.screen[data-listening="true"] .flood { clip-path: circle(150% at var(--mic-x, 50%) calc(100% - 5.5rem)); transition-duration: 700ms; }
+
+.sampleBar { margin: 0; padding: 0.625rem var(--gutter); background: var(--ink); color: #fff; font-size: 0.875rem; }
+.sampleBar a { color: var(--marigold); white-space: nowrap; }
+
+.top { display: flex; align-items: center; gap: 1rem; padding: 0.5rem var(--gutter); min-height: 3.5rem; }
+.brand { font-weight: 800; letter-spacing: -0.02em; font-size: 1.125rem; text-decoration: none; padding: 0.625rem 0; }
+.count { margin-left: auto; }
+
+.clock { margin-left: auto; min-width: 4.5ch; text-align: right; font-size: 1.5rem; font-weight: 750; letter-spacing: -0.02em; }
+.clock[data-low="true"] { color: var(--weak); }
+.screen[data-listening="true"] .clock { color: inherit; }
+.timeTrack { margin: 0 var(--gutter); height: 4px; border-radius: 2px; background: var(--hairline); overflow: hidden; }
+.timeTrack i { display: block; height: 100%; background: var(--ink); transform-origin: left; transition: transform 1s linear, background-color 200ms ease; }
+.timeTrack i[data-low="true"] { background: var(--weak); }
+
+.track { display: flex; gap: 0.25rem; padding: 0 var(--gutter); }
+.track i { flex: 1; height: 4px; border-radius: 2px; background: var(--ink); opacity: 0.14; transition: opacity 240ms ease; }
+.track i[data-state="done"] { opacity: 0.4; }
+.track i[data-state="current"], .track i[data-state="passed"] { opacity: 1; }
+.track i[data-state="passed"] { background: var(--good); }
+
+.body { flex: 1; display: grid; }
+.stage { display: flex; flex-direction: column; min-width: 0; padding: clamp(1.25rem, 5vh, 4rem) var(--gutter) 0; }
+.entry { flex: 1; display: flex; flex-direction: column; }
+
+.sounds { margin: 0.5rem 0 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 1.25rem; font-size: 1.0625rem; }
+.ipa { font-family: var(--font-reading), serif; font-size: 1.625rem; }
+
+.meaning { margin-top: clamp(1.25rem, 4vh, 2.5rem); font-size: 1.125rem; line-height: 1.5; max-width: 44ch; animation: settle 320ms var(--ease-out) 160ms backwards; }
+.meaning p { margin: 0; }
+.example { font-family: var(--font-reading), serif; font-style: italic; font-size: 1.1875rem; }
+
+.problem { margin-top: clamp(1.25rem, 4vh, 2.5rem); padding-left: 1rem; border-left: 4px solid var(--weak); max-width: 48ch; animation: settle 240ms var(--ease-out); }
+.problem h2 { margin: 0 0 0.25rem; font-size: 1.25rem; }
+.problem p { margin: 0; line-height: 1.5; }
+
+.replay { align-self: flex-start; margin-top: 0.25rem; }
+
+.message { min-height: 100dvh; display: flex; flex-direction: column; justify-content: center; padding: 2rem var(--gutter); max-width: 48rem; }
+.message h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.5rem); line-height: 1.08; letter-spacing: -0.03em; font-weight: 750; text-wrap: balance; }
+.message p { font-size: 1.125rem; line-height: 1.5; max-width: 48ch; }
+.messageActions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.5rem; }
+.message .loading { font-size: clamp(1.5rem, 4vw, 2.25rem); font-weight: 650; }
+.dots i { display: inline-block; width: 0.2em; height: 0.2em; margin-left: 0.18em; border-radius: 50%; background: currentColor; animation: blink 900ms ease infinite; }
+.dots i:nth-child(2) { animation-delay: 150ms; }
+.dots i:nth-child(3) { animation-delay: 300ms; }
+
+@media (max-height: 860px) {
+  .stage { padding-top: 0.875rem; }
+  .top { min-height: 2.75rem; padding-block: 0; }
+}
+
+@keyframes settle { from { opacity: 0; transform: translateY(8px); } }
+@keyframes blink { 50% { opacity: 0.2; } }
+
+@media (min-width: 1000px) {
+  .screen { --mic-x: calc((100% - 17rem) / 2); }
+  .body { grid-template-columns: minmax(0, 1fr) 17rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flood { clip-path: none; opacity: 0; transition: opacity 200ms ease; }
+  .screen[data-listening="true"] .flood { clip-path: none; opacity: 1; transition-duration: 200ms; }
+  .meaning, .problem { animation: none; }
+}

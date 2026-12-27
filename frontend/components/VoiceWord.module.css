@@ -1,0 +1,35 @@
+.frame { container-type: inline-size; width: 100%; }
+
+.word {
+  margin: 0;
+  /* Sized by letter count, so the longest word at its heaviest still fits a narrow phone. */
+  font-size: min(var(--word-max, min(13rem, 20vh)), calc(100cqw / (var(--letters) * 0.64)));
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  font-weight: 680;
+}
+
+.letters { display: inline-flex; white-space: nowrap; }
+
+/* The slot handles the entrance, the letter handles its weight, so they never fight. */
+.slot {
+  display: inline-block;
+  animation: arrive 420ms var(--ease-out) backwards;
+  animation-delay: calc(var(--i) * 28ms);
+}
+.letter { display: inline-block; transition: font-weight 260ms var(--ease-out); }
+.word[data-listening="true"] .letter { transition: none; font-weight: 280; }
+.word[data-playing="true"] .letter {
+  animation: ripple 900ms var(--ease-in-out) infinite;
+  animation-delay: calc(var(--i) * 60ms);
+}
+
+@keyframes arrive { from { opacity: 0; transform: translateY(0.22em); } }
+@keyframes ripple { 0%, 60%, 100% { font-weight: 680; } 30% { font-weight: 340; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .slot { animation: fade 200ms ease backwards; }
+  .word[data-playing="true"] .letter { animation: none; }
+  .word[data-listening="true"] .letter { font-weight: 680; }
+  @keyframes fade { from { opacity: 0; } }
+}
