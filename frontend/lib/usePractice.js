@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { getWords, saveAttempt } from "./api";
-import { loadSdk, startAssessment } from "./assess";
+import { startAssessment, warmUp } from "./assess";
 import { drawWords, markSeen } from "./draw";
 import { describeError } from "./errors";
 import { playExample, playRecording, stopExample } from "./playback";
@@ -46,7 +46,6 @@ export function usePractice(level, sample, seconds) {
       const data = await getWords(level);
       const words = drawWords(data.words, level, seconds ? undefined : WORDS_PER_PRACTICE);
       setBank({ ...data, all: data.words, words });
-      if (!sample) loadSdk().catch(() => {}); // Fetch early so the first tap is quick.
     } catch (cause) {
       setLoadError(describeError(cause));
     }
@@ -59,6 +58,9 @@ export function usePractice(level, sample, seconds) {
   useEffect(() => {
     wordRef.current = word?.id;
     if (word) markSeen(level, word.id);
+    // Renews the token between words if it has run out.
+    if (word && !sample && bank.speechConfigured) warmUp();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [word, level]);
 
   // The clock only runs while it's the learner's turn. It waits while the microphone opens,

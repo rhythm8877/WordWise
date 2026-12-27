@@ -2,8 +2,9 @@
 
 WordWise helps people practice American English pronunciation one word at a time. See a word, hear it in a US voice, say it, and get a real score for the word and for each sound in it.
 
-**Live site:** not deployed yet
-**API health check:** not deployed yet
+**Live site:** https://word-wise-1m48.vercel.app
+
+**API health check:** https://word-wise-dusky-tau.vercel.app/api/health
 
 ## Features
 
@@ -100,6 +101,8 @@ Import this repository into Vercel twice:
 2. **Website**: root directory `frontend`. Set `NEXT_PUBLIC_API_URL` to the API's address.
 
 Then set `FRONTEND_ORIGINS` on the API project to the website's address and redeploy the API.
+
+To test the hosted database from your laptop, put the backend variables in `backend/.env.production` (ignored by Git) and run `python check_database.py`.
 
 ## Known limitations
 

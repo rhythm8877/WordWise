@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { getProgress, resetProgress } from "@/lib/api";
+import { warmUp } from "@/lib/assess";
 import { LEVELS } from "@/lib/levels";
 import { getSessionId } from "@/lib/session";
 import { practiceUrl, SESSIONS } from "@/lib/sessions";
@@ -19,6 +20,7 @@ export default function Home() {
   useEffect(() => {
     // Progress is a bonus on this screen: if it can't load, practice still works.
     getProgress(getSessionId()).then(setProgress, () => {});
+    warmUp();
   }, []);
 
   const reset = async () => {

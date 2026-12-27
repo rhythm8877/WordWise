@@ -8,16 +8,29 @@ const SCORING_TIMEOUT_MS = 15000;
 const QUIET_PEAK = 0.002;
 
 let cachedToken = null; // { token, region, expiresAt }
+let tokenRequest = null; // shared, so two callers never ask twice
 
 async function getToken() {
   if (cachedToken && cachedToken.expiresAt > Date.now()) return cachedToken;
-  const fresh = cachedToken?.rejected === true;
-  const { token, region, expiresIn } = await getSpeechToken(fresh);
-  cachedToken = { token, region, expiresAt: Date.now() + expiresIn * 1000 };
-  return cachedToken;
+  tokenRequest ||= getSpeechToken(cachedToken?.rejected === true)
+    .then(({ token, region, expiresIn }) => {
+      cachedToken = { token, region, expiresAt: Date.now() + expiresIn * 1000 };
+      return cachedToken;
+    })
+    .finally(() => {
+      tokenRequest = null;
+    });
+  return tokenRequest;
 }
 
-export const loadSdk = () => import("microsoft-cognitiveservices-speech-sdk");
+const loadSdk = () => import("microsoft-cognitiveservices-speech-sdk");
+
+// Does the slow setup before the learner taps the mic: wakes the server, gets a token and loads the
+// speech code. Safe to call often. Any failure is ignored here and reported by the real attempt.
+export function warmUp() {
+  loadSdk().catch(() => {});
+  getToken().catch(() => {});
+}
 
 async function openMicrophone() {
   if (!navigator.mediaDevices?.getUserMedia) throw new AppError("mic_unsupported");
